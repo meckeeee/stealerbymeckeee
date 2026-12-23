@@ -5,8 +5,8 @@ from datetime import datetime
 from pathlib import Path
 
 # ─── конфиг (B64) ─────────────────────────────────────────────────────────────
-_TG_TOKEN_B64   = "OTE2OTQ4NzE0NDpBQUdTVDktSEV2Q2lJeHZ4aTVhY05QeW5RUGo2UmxFUmtVMA=="
-_TG_CHAT_ID_B64 = "MTg3NDE5NTEyOQ=="
+_TG_TOKEN_B64   = ""
+_TG_CHAT_ID_B64 = ""
 
 TG_TOKEN   = base64.b64decode(_TG_TOKEN_B64).decode()
 TG_CHAT_ID = base64.b64decode(_TG_CHAT_ID_B64).decode()
