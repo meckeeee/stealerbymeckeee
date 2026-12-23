@@ -3,8 +3,8 @@ import os, json, base64, zipfile, time, threading, random, string
 from pathlib import Path
 import urllib.request, urllib.parse
 
-TG_TOKEN = base64.b64decode("OTE2OTQ4NzE0NDpBQUdTVDktSEV2Q2lJeHZ4aTVhY05QeW5RUGo2UmxFUmtVMA==").decode()
-ALLOWED_IDS = {1874195129}
+TG_TOKEN = base64.b64decode("").decode()
+ALLOWED_IDS = {}
 DUMP_DIR = Path("dumps"); DUMP_DIR.mkdir(exist_ok=True)
 
 STATE = {
