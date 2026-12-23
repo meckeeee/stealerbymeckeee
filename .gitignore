@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.spec
+dumps/
+*.zip
+*.exe
+*.log
+.idea/
+.env
